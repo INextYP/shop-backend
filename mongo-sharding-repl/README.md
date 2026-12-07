@@ -1,5 +1,6 @@
-# pymongo-api
+# shop-backend: шардирование с репликацией
 
+Вариант стенда из [shop-backend](https://github.com/INextYP/shop-backend). Общее описание, сравнение схем и ограничения — в корневом README.
 ## Как запустить
 
 Запускаем mongodb и приложение
